@@ -1,0 +1,11 @@
+class Animal:
+    def speak(self):
+        print("Animal speaking")
+
+class Dog(Animal):
+    print("Hiiiiiiiiii")
+    def sk(self):
+        print("dog is speaking")
+
+d = Dog()
+d.speak()
